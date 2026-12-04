@@ -240,7 +240,7 @@ Its scientific value lies in establishing mathematical representations and hypot
 
 </details>
 
-**Deterministic Spiral-Time Governance for Safe Execution Filtering under Hallucinations in LLM-Controlled Climbing and Walking Robots**
+**[Deterministic Spiral-Time Governance for Safe Execution Filtering under Hallucinations in LLM-Controlled Climbing and Walking Robots](https://doi.org/10.47852/bonviewJCWR620210161)**
 
 <details>
 <summary><strong>Details</strong></summary>
