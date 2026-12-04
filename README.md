@@ -251,7 +251,7 @@ Its scientific value lies in establishing mathematical representations and hypot
 
 **Journal:** *Journal of Climbing and Walking Robots*
 
-**DOI:** Forthcoming
+**DOI:**   [10.47852/bonviewJCWR620210161](https://doi.org/10.47852/bonviewJCWR620210161)
 
 ### Research Overview
 
