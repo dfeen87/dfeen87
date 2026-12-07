@@ -351,7 +351,7 @@ Open to professional opportunities, independent research collaborations, softwar
 
 <p align="center">
   <a href="https://t.me/BRUL3M0N">
-    <img src="./Brulemon.png" width="150" alt="Connect on Telegram">
+    <img src="Brulemon.png.jpeg" width="150" alt="Connect on Telegram">
   </a>
 </p>
 
@@ -362,6 +362,8 @@ Open to professional opportunities, independent research collaborations, softwar
 </p>
 
 ---
+
+<div align="center">
 
   <h3>Thank you for reading my GitHub README.</h3>
 
@@ -382,10 +384,8 @@ Open to professional opportunities, independent research collaborations, softwar
   </p>
 
   <p>
-    <em>
-      A photograph I took at Lake Galena,
-      a beautiful park in historic Bucks County, Pennsylvania.
-    </em>
+    <em>A photograph I took at Lake Galena,
+      a beautiful park in historic Bucks County, Pennsylvania.</em>
   </p>
 
 </div>
