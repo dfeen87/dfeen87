@@ -349,9 +349,17 @@ Open to professional opportunities, independent research collaborations, softwar
 
 **Connect with me directly:**
 
-[![Telegram](https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BRUL3M0N)
+<p align="center">
+  <a href="https://t.me/BRUL3M0N">
+    <img src="./Brulemon.png" width="150" alt="Connect on Telegram">
+  </a>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://t.me/BRUL3M0N">
+    <img src="https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Contact Me on Telegram">
+  </a>
+</p>
 
 ---
 
