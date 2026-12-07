@@ -338,7 +338,22 @@ Final conclusions, manuscript details, and publication information remain subjec
 
 ---
 
+## Professional Opportunities & Collaboration
+
+Open to professional opportunities, independent research collaborations, software engineering projects, technical documentation and cybersecurity initiatives.
+
+- **Software Engineering & Architecture**
+- **Cybersecurity & AI Governance**
+- **Technical Writing & Scientific Research**
+- **Open-Source Development**
+
+**Connect with me directly:**
+
+[![Telegram](https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BRUL3M0N)
+
 <div align="center">
+
+---
 
   <h3>Thank you for reading my GitHub README.</h3>
 
